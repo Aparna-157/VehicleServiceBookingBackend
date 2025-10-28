@@ -1,0 +1,293 @@
+[
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "AddServiceCenter",
+    "RelativePath": "api/ServiceCenter/add-center",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "center",
+        "Type": "ServiceCenterService.Models.ServiceCenter",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "AddMechanic",
+    "RelativePath": "api/ServiceCenter/add-mechanic",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mechanic",
+        "Type": "ServiceCenterService.Models.Mechanic",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "AddServiceType",
+    "RelativePath": "api/ServiceCenter/add-service-type",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "serviceType",
+        "Type": "ServiceCenterService.Models.ServiceType",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "AssignServiceTypeToMechanic",
+    "RelativePath": "api/ServiceCenter/assign-service-type",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "assignment",
+        "Type": "ServiceCenterService.Models.MechanicServiceType",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 500
+      }
+    ]
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "GetServiceCenterById",
+    "RelativePath": "api/ServiceCenter/center/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "GetAllServiceCenters",
+    "RelativePath": "api/ServiceCenter/centers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "SoftDeleteServiceCenter",
+    "RelativePath": "api/ServiceCenter/delete-center/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "SoftDeleteMechanic",
+    "RelativePath": "api/ServiceCenter/delete-mechanic/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "SoftDeleteServiceType",
+    "RelativePath": "api/ServiceCenter/delete-service-type/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "GetMechanicById",
+    "RelativePath": "api/ServiceCenter/mechanic/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "GetAllMechanics",
+    "RelativePath": "api/ServiceCenter/mechanics",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "GetServiceTypeById",
+    "RelativePath": "api/ServiceCenter/service-type/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "GetAllServiceTypes",
+    "RelativePath": "api/ServiceCenter/service-types",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "UpdateServiceCenter",
+    "RelativePath": "api/ServiceCenter/update-center/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updatedCenter",
+        "Type": "ServiceCenterService.Models.ServiceCenter",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "UpdateMechanic",
+    "RelativePath": "api/ServiceCenter/update-mechanic/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updatedMechanic",
+        "Type": "ServiceCenterService.Models.Mechanic",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ServiceCenterService.Controllers.ServiceCenterController",
+    "Method": "UpdateServiceType",
+    "RelativePath": "api/ServiceCenter/update-service-type/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updatedType",
+        "Type": "ServiceCenterService.Models.ServiceType",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,6 @@
+@BookingService.cs_HostAddress = http://localhost:5258
+
+GET {{BookingService.cs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
