@@ -1,86 +1,34 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\",
+  "WorkspaceRootPath": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\userservice\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|solutionrelative:userservice\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F807FA5F-D36D-4AF4-A506-D8097922E34A}|BookingService.cs\\BookingService.cs.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\bookingservice.cs\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F807FA5F-D36D-4AF4-A506-D8097922E34A}|BookingService.cs\\BookingService.cs.csproj|solutionrelative:bookingservice.cs\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F807FA5F-D36D-4AF4-A506-D8097922E34A}|BookingService.cs\\BookingService.cs.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\bookingservice.cs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F807FA5F-D36D-4AF4-A506-D8097922E34A}|BookingService.cs\\BookingService.cs.csproj|solutionrelative:bookingservice.cs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\servicecenterservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|solutionrelative:servicecenterservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{528F1EDA-FD64-4445-B2C5-8F1176070725}|VehicleService\\VehicleService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\vehicleservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{528F1EDA-FD64-4445-B2C5-8F1176070725}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\userservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|solutionrelative:userservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{528F1EDA-FD64-4445-B2C5-8F1176070725}|VehicleService\\VehicleService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\vehicleservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{528F1EDA-FD64-4445-B2C5-8F1176070725}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{528F1EDA-FD64-4445-B2C5-8F1176070725}|VehicleService\\VehicleService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\vehicleservice\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{528F1EDA-FD64-4445-B2C5-8F1176070725}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F807FA5F-D36D-4AF4-A506-D8097922E34A}|BookingService.cs\\BookingService.cs.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\bookingservice.cs\\dtos\\bookingdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F807FA5F-D36D-4AF4-A506-D8097922E34A}|BookingService.cs\\BookingService.cs.csproj|solutionrelative:bookingservice.cs\\dtos\\bookingdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F807FA5F-D36D-4AF4-A506-D8097922E34A}|BookingService.cs\\BookingService.cs.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\bookingservice.cs\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F807FA5F-D36D-4AF4-A506-D8097922E34A}|BookingService.cs\\BookingService.cs.csproj|solutionrelative:bookingservice.cs\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\servicecenterservice\\controllers\\servicecentercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|solutionrelative:servicecenterservice\\controllers\\servicecentercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\servicecenterservice\\models\\mechanicservicetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|solutionrelative:servicecenterservice\\models\\mechanicservicetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\servicecenterservice\\models\\servicetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|solutionrelative:servicecenterservice\\models\\servicetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\servicecenterservice\\models\\mechanic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|solutionrelative:servicecenterservice\\models\\mechanic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\servicecenterservice\\data\\servicecenterdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|solutionrelative:servicecenterservice\\data\\servicecenterdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\servicecenterservice\\models\\servicecenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|solutionrelative:servicecenterservice\\models\\servicecenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\servicecenterservice\\migrations\\20251028040353_secondcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|solutionrelative:servicecenterservice\\migrations\\20251028040353_secondcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\userservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|c:\\users\\2440952\\onedrive - cognizant\\desktop\\vehicleservicebookingproject (final)\\vehicleservicebookingproject\\userservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|solutionrelative:userservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\servicecenterservice\\migrations\\20251028041830_thirdcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|solutionrelative:servicecenterservice\\migrations\\20251028041830_thirdcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|c:\\users\\2440952\\onedrive - cognizant\\desktop\\vehicleservicebookingproject (final)\\vehicleservicebookingproject\\userservice\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|solutionrelative:userservice\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|c:\\users\\2440526\\source\\repos\\vehicleservicebookingproject\\servicecenterservice\\migrations\\20251028040602_newcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BEA334AB-5F9F-45A5-8FA3-3DCF11481335}|ServiceCenterService\\ServiceCenterService.csproj|solutionrelative:servicecenterservice\\migrations\\20251028040602_newcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|c:\\users\\2440952\\onedrive - cognizant\\desktop\\vehicleservicebookingproject (final)\\vehicleservicebookingproject\\userservice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|solutionrelative:userservice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|c:\\users\\2440952\\onedrive - cognizant\\desktop\\vehicleservicebookingproject (final)\\vehicleservicebookingproject\\userservice\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|solutionrelative:userservice\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|c:\\users\\2440952\\onedrive - cognizant\\desktop\\vehicleservicebookingproject (final)\\vehicleservicebookingproject\\userservice\\log4net.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|solutionrelative:userservice\\log4net.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|c:\\users\\2440952\\onedrive - cognizant\\desktop\\vehicleservicebookingproject (final)\\vehicleservicebookingproject\\userservice\\userservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|solutionrelative:userservice\\userservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|c:\\users\\2440952\\onedrive - cognizant\\desktop\\vehicleservicebookingproject (final)\\vehicleservicebookingproject\\userservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{437D09DD-A770-4276-98D0-CA03A19F6137}|UserService\\UserService.csproj|solutionrelative:userservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -95,250 +43,93 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "UserController.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\UserService\\Controllers\\UserController.cs",
-              "RelativeDocumentMoniker": "UserService\\Controllers\\UserController.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\UserService\\Controllers\\UserController.cs",
-              "RelativeToolTip": "UserService\\Controllers\\UserController.cs",
-              "ViewState": "AgIAAEIAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T08:28:39.934Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "ServiceCenterService\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Properties\\launchSettings.json",
-              "RelativeToolTip": "ServiceCenterService\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\UserService\\appsettings.json",
+              "RelativeDocumentMoniker": "UserService\\appsettings.json",
+              "ToolTip": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\UserService\\appsettings.json",
+              "RelativeToolTip": "UserService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-28T07:00:18.142Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\UserService\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "UserService\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\UserService\\Properties\\launchSettings.json",
-              "RelativeToolTip": "UserService\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-28T06:59:44.872Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\VehicleService\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "VehicleService\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\VehicleService\\Properties\\launchSettings.json",
-              "RelativeToolTip": "VehicleService\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-28T06:58:56.005Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\VehicleService\\Program.cs",
-              "RelativeDocumentMoniker": "VehicleService\\Program.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\VehicleService\\Program.cs",
-              "RelativeToolTip": "VehicleService\\Program.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T06:53:24.076Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\BookingService.cs\\Program.cs",
-              "RelativeDocumentMoniker": "BookingService.cs\\Program.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\BookingService.cs\\Program.cs",
-              "RelativeToolTip": "BookingService.cs\\Program.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAACMAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T10:28:44.915Z",
+              "WhenOpened": "2025-11-11T08:25:38.648Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "BookingController.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\BookingService.cs\\Controllers\\BookingController.cs",
-              "RelativeDocumentMoniker": "BookingService.cs\\Controllers\\BookingController.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\BookingService.cs\\Controllers\\BookingController.cs",
-              "RelativeToolTip": "BookingService.cs\\Controllers\\BookingController.cs",
-              "ViewState": "AgIAAEQAAAAAAAAAAAAAwDwAAAAAAAAAAAAAAA==",
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\UserService\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "UserService\\Models\\Login.cs",
+              "ToolTip": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\UserService\\Models\\Login.cs",
+              "RelativeToolTip": "UserService\\Models\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T06:33:20.055Z",
+              "WhenOpened": "2025-11-11T08:25:30.483Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "VehicleController.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\VehicleService\\Controllers\\VehicleController.cs",
-              "RelativeDocumentMoniker": "VehicleService\\Controllers\\VehicleController.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\VehicleService\\Controllers\\VehicleController.cs",
-              "RelativeToolTip": "VehicleService\\Controllers\\VehicleController.cs",
-              "ViewState": "AgIAANEBAAAAAAAAAAAuwAkAAAAwAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\UserService\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UserService\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\UserService\\Models\\User.cs",
+              "RelativeToolTip": "UserService\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T06:53:38.157Z",
+              "WhenOpened": "2025-11-11T08:25:13.065Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Booking.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\BookingService.cs\\Models\\Booking.cs",
-              "RelativeDocumentMoniker": "BookingService.cs\\Models\\Booking.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\BookingService.cs\\Models\\Booking.cs",
-              "RelativeToolTip": "BookingService.cs\\Models\\Booking.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAUwB4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T06:27:05.76Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "BookingDetailsDto.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\BookingService.cs\\DTOs\\BookingDetailsDto.cs",
-              "RelativeDocumentMoniker": "BookingService.cs\\DTOs\\BookingDetailsDto.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\BookingService.cs\\DTOs\\BookingDetailsDto.cs",
-              "RelativeToolTip": "BookingService.cs\\DTOs\\BookingDetailsDto.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAcwAsAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T06:32:45.314Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "20251028041830_thirdcreate.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Migrations\\20251028041830_thirdcreate.cs",
-              "RelativeDocumentMoniker": "ServiceCenterService\\Migrations\\20251028041830_thirdcreate.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Migrations\\20251028041830_thirdcreate.cs",
-              "RelativeToolTip": "ServiceCenterService\\Migrations\\20251028041830_thirdcreate.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBIAAABFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T04:18:31.168Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ServiceCenterController.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Controllers\\ServiceCenterController.cs",
-              "RelativeDocumentMoniker": "ServiceCenterService\\Controllers\\ServiceCenterController.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Controllers\\ServiceCenterController.cs",
-              "RelativeToolTip": "ServiceCenterService\\Controllers\\ServiceCenterController.cs",
-              "ViewState": "AgIAAJAAAAAAAAAAAAAAAJsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T04:14:26.068Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "MechanicServiceType.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Models\\MechanicServiceType.cs",
-              "RelativeDocumentMoniker": "ServiceCenterService\\Models\\MechanicServiceType.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Models\\MechanicServiceType.cs",
-              "RelativeToolTip": "ServiceCenterService\\Models\\MechanicServiceType.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAswBoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T04:12:52.606Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "ServiceType.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Models\\ServiceType.cs",
-              "RelativeDocumentMoniker": "ServiceCenterService\\Models\\ServiceType.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Models\\ServiceType.cs",
-              "RelativeToolTip": "ServiceCenterService\\Models\\ServiceType.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T03:27:15.363Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ServiceCenterDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Data\\ServiceCenterDbContext.cs",
-              "RelativeDocumentMoniker": "ServiceCenterService\\Data\\ServiceCenterDbContext.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Data\\ServiceCenterDbContext.cs",
-              "RelativeToolTip": "ServiceCenterService\\Data\\ServiceCenterDbContext.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAoAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T04:14:06.786Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Mechanic.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Models\\Mechanic.cs",
-              "RelativeDocumentMoniker": "ServiceCenterService\\Models\\Mechanic.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Models\\Mechanic.cs",
-              "RelativeToolTip": "ServiceCenterService\\Models\\Mechanic.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAQwBMAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T03:27:51.481Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "20251028040602_newCreate.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Migrations\\20251028040602_newCreate.cs",
-              "RelativeDocumentMoniker": "ServiceCenterService\\Migrations\\20251028040602_newCreate.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Migrations\\20251028040602_newCreate.cs",
-              "RelativeToolTip": "ServiceCenterService\\Migrations\\20251028040602_newCreate.cs",
+              "DocumentIndex": 4,
+              "Title": "log4net.config",
+              "DocumentMoniker": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\UserService\\log4net.config",
+              "RelativeDocumentMoniker": "UserService\\log4net.config",
+              "ToolTip": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\UserService\\log4net.config",
+              "RelativeToolTip": "UserService\\log4net.config",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T04:06:02.916Z"
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-11T08:20:29.306Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "20251028040353_secondCreate.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Migrations\\20251028040353_secondCreate.cs",
-              "RelativeDocumentMoniker": "ServiceCenterService\\Migrations\\20251028040353_secondCreate.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Migrations\\20251028040353_secondCreate.cs",
-              "RelativeToolTip": "ServiceCenterService\\Migrations\\20251028040353_secondCreate.cs",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\UserService\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "UserService\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\UserService\\appsettings.Development.json",
+              "RelativeToolTip": "UserService\\appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T04:03:53.274Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "ServiceCenter.cs",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Models\\ServiceCenter.cs",
-              "RelativeDocumentMoniker": "ServiceCenterService\\Models\\ServiceCenter.cs",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\ServiceCenterService\\Models\\ServiceCenter.cs",
-              "RelativeToolTip": "ServiceCenterService\\Models\\ServiceCenter.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAwwBYAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T03:22:11.587Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\UserService\\appsettings.json",
-              "RelativeDocumentMoniker": "UserService\\appsettings.json",
-              "ToolTip": "C:\\Users\\2440526\\source\\repos\\VehicleServiceBookingProject\\UserService\\appsettings.json",
-              "RelativeToolTip": "UserService\\appsettings.json",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-24T08:19:47.002Z"
+              "WhenOpened": "2025-11-11T08:20:21.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\UserService\\Program.cs",
+              "RelativeDocumentMoniker": "UserService\\Program.cs",
+              "ToolTip": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\UserService\\Program.cs",
+              "RelativeToolTip": "UserService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T08:01:13.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserService",
+              "DocumentMoniker": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\UserService\\UserService.csproj",
+              "RelativeDocumentMoniker": "UserService\\UserService.csproj",
+              "ToolTip": "C:\\Users\\2440952\\OneDrive - Cognizant\\Desktop\\VehicleServiceBookingProject (FINAL)\\VehicleServiceBookingProject\\UserService\\UserService.csproj",
+              "RelativeToolTip": "UserService\\UserService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T08:01:03.705Z",
+              "EditorCaption": ""
             }
           ]
         }

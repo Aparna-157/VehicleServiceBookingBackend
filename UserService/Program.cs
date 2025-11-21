@@ -1,13 +1,24 @@
-﻿using Microsoft.AspNetCore.Authentication.JwtBearer;
+﻿using log4net;
+using log4net.Config;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
+using System.Reflection;
 using System.Text;
 using UserService.Data;
 using UserService.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
+// Add Log4net
+var logRepository = LogManager.GetRepository(Assembly.GetEntryAssembly());
+XmlConfigurator.Configure(new FileInfo("log4net.config"));
+log4net.LogManager.GetLogger(typeof(Program)).Info("Application has started and Log4net is active.");
+builder.Logging.ClearProviders();
+builder.Logging.AddLog4Net("log4net.config");
+
 // Database
+
 builder.Services.AddDbContext<UserDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
@@ -18,6 +29,7 @@ builder.Services.AddAuthorization(options =>
 });
 
 // Controllers & Swagger
+//registering many essential framework services that your application depends on
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
@@ -73,7 +85,7 @@ using (var scope = app.Services.CreateScope())
             Email = "admin@example.com",
             Phone = "9999999999", // ✅ A
             Address = "System",
-            PasswordHash = "admin123", // Hash in production
+            PasswordHash = "admin123", 
             Role = "Admin",
             RegistrationDate = DateTime.Now
         });
